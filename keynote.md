@@ -30,7 +30,7 @@ permalink: /keynote/
       
       <div class="editorial-quote-box">
         <span class="eq-label">講演題目</span>
-        <p class="eq-title">「未定」</p>
+        <p class="eq-title">「生成AIによる組織的なコンテンツ生成について」</p>
       </div>
     </div>
   </div>
